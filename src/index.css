@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------
+   Jardin d'Azur — porcelaine bleue et blanche.
+   Deux polices seulement :
+   - Aptos (si installée chez l'invité), sinon Figtree : tout le texte
+   - Bodoni Moda : uniquement les noms des mariés et les grands titres
+   ------------------------------------------------------------ */
+@theme {
+  --color-porcelaine: #F7F9FD;
+  --color-lavande: #ECEEF8;
+  --color-ciel: #CBE6F2;
+  --color-hortensia: #6F8CC8;
+  --color-cobalt: #203F8E;
+  --color-cobalt-fonce: #172F6B;
+  --color-encre: #18233F;
+  --color-brume: #5D6684;
+
+  --font-sans: "Aptos", "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bodoni Moda", "Didot", Georgia, serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    @apply bg-porcelaine text-encre font-sans antialiased;
+    font-size: 17px;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  :focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 3px; }
+  button { cursor: pointer; }
+}
+
+
+/* Motif de doublure d'enveloppe */
+.doublure {
+  background-color: var(--color-cobalt);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='%23ffffff' fill-opacity='.22'%3E%3Cpath d='M11 4c-2 2.5-2 5 0 7 2-2 2-4.5 0-7zM11 18c-2-2.5-2-5 0-7 2 2 2 4.5 0 7zM4 11c2.5-2 5-2 7 0-2 2-4.5 2-7 0zM18 11c-2.5 2-5 2-7 0 2-2 4.5-2 7 0z'/%3E%3Ccircle cx='33' cy='33' r='2'/%3E%3Ccircle cx='33' cy='26' r='1.2'/%3E%3Ccircle cx='33' cy='40' r='1.2'/%3E%3Ccircle cx='26' cy='33' r='1.2'/%3E%3Ccircle cx='40' cy='33' r='1.2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.points { border-bottom: 1px dotted rgb(32 63 142 / .5); transform: translateY(-5px); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
