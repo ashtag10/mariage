@@ -53,7 +53,7 @@ function Bloc({ ev, i }: { ev: Evenement; i: number }) {
       <h3 className="font-display text-3xl leading-tight text-cobalt">{ev.titre}</h3>
       <p className="mt-1">
         {ev.lieu}
-        {ev.heure && <>, à partir de <strong className="font-semibold text-cobalt">{ev.heure}</strong></>}
+        {ev.heure && <>, à <strong className="font-semibold text-cobalt">{ev.heure}</strong></>}
       </p>
       {ev.famille && (
         <motion.p

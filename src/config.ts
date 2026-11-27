@@ -48,8 +48,20 @@ export const CONFIG = {
       n: 9,
       jour: 'Samedi',
       evenements: [
-        { titre: 'Mariage civil', lieu: 'Mairie de Bafoussam', heure: '', carte: 'Mairie de Bafoussam, Cameroun', lien: '' },
-        { titre: 'Réception', lieu: 'Bafoussam', heure: '20h', carte: 'Bafoussam, Cameroun', lien: '' },
+        {
+          titre: 'Mariage civil',
+          lieu: "Communauté Urbaine de Bafoussam, suivi d'un vin d'honneur à l'esplanade",
+          heure: '11h',
+          carte: 'Communauté Urbaine de Bafoussam, Cameroun',
+          lien: '',
+        },
+        {
+          titre: 'Réception et Soirée de Gala',
+          lieu: 'Résidence familiale, descente SPC avant le contrôle mixte',
+          heure: '19h',
+          carte: 'Descente SPC avant le contrôle mixte, Bafoussam, Cameroun',
+          lien: '',
+        },
       ],
     },
   ] satisfies Jour[],

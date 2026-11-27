@@ -33,7 +33,7 @@ const TENUES = [
   {
     cle: 'reception',
     onglet: 'La réception',
-    quand: 'Samedi 9 janvier, à partir de 20h',
+    quand: 'Samedi 9 janvier, à 19h',
     lignes: [
       'Mesdames : une robe longue bleu hortensia, bleu ciel ou lavande. Les imprimés fleuris sont les bienvenus.',
       'Messieurs : un costume bleu nuit ou gris perle, une cravate ou un nœud bleu ciel.',
